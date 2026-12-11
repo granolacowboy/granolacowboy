@@ -1,4 +1,4 @@
-# Rich Berman
+# Richard Berman
 
 **Legal technology consultant and systems builder focused on reliable automation for law firms.**
 
