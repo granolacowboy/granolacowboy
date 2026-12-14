@@ -6,7 +6,7 @@ I build the layer between legal operations and software: intake systems, workflo
 
 My public work emphasizes a simple idea: **use models for language and judgment support; use deterministic software for rules, records, gates, provenance, and verification.**
 
-**[Engineering methodology →](https://granolacowboy.dev/writing/post-4-deterministic-ai)** How I use AI agents to build deterministic systems without trusting the agents to be deterministic.
+**[Intake safety proof →](https://granolacowboy.dev/projects/intake-safety/)** A fictional inquiry moves through a model-driven intake flow while conflicts, writes, and evaluation are enforced outside the model.
 
 ## Selected work
 
