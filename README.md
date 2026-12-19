@@ -1,4 +1,4 @@
-# Rich Berman
+# Richard Berman
 
 **Legal technology consultant and systems builder focused on reliable automation for law firms.**
 
@@ -6,7 +6,7 @@ I build the layer between legal operations and software: intake systems, workflo
 
 My public work emphasizes a simple idea: **use models for language and judgment support; use deterministic software for rules, records, gates, provenance, and verification.**
 
-**[Engineering methodology →](https://granolacowboy.dev/writing/post-4-deterministic-ai)** How I use AI agents to build deterministic systems without trusting the agents to be deterministic.
+**[Intake safety proof →](https://granolacowboy.dev/projects/intake-safety/)** A fictional inquiry moves through a model-driven intake flow while conflicts, writes, and evaluation are enforced outside the model.
 
 ## Selected work
 
@@ -16,7 +16,7 @@ My public work emphasizes a simple idea: **use models for language and judgment 
 | **[intake-eval-harness](https://github.com/granolacowboy/intake-eval-harness)** | A reusable MCP evaluation harness for answer + execution-trace assertions, JSON/JUnit evidence, provenance, latency/call budgets, and regression gates across stdio, SSE, and streamable HTTP. |
 | **[mhsb-intake-leak-calculator](https://github.com/granolacowboy/mhsb-intake-leak-calculator)** | A browser-only law-firm intake model with explicit assumptions, sourced coefficients, automated tests, accessibility checks, and zero runtime tracking. **[Live tool](https://www.mhsbsolutions.com/tools/intake-revenue-leak-calculator/)** |
 | **[llm-security-for-law-firms](https://github.com/MHSBai/llm-security-for-law-firms)** | A practical threat model and adoption checklist for using LLMs in law firms. **[Read it](https://mhsbai.github.io/llm-security-for-law-firms/)** |
-| **[granolacowboy.dev](https://github.com/granolacowboy/granolacowboy.dev)** | Source for my technical field notes and case studies, built as a minimal static Astro site with build-time verification. **[Visit](https://granolacowboy.dev)** |
+| **[granolacowboy.dev](https://github.com/granolacowboy/granolacowboy.dev)** | Source for my personal site and weblog, built as a minimal static Astro site with build-time verification. **[Visit](https://granolacowboy.dev)** |
 
 ## Engineering principles
 
